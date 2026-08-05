@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#021173" />
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.1.0/css/all.min.css"
+    integrity="sha512-59mflmEHdfG3+iNat6Jg0HZPgYcAhZ7q0VO+q50sfkQDMBpoaSJfjJU2HuH5aBeMZyTwfKB54G8hratLP3Jsow=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+  <link rel="shortcut icon" href="favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="favicon/site.webmanifest" />
+</head>
+
+<body>
+  <!-- LOADING SCREEN  -->
+  <div id="loading-screen" class="hidden-element">
+    <!-- <div class="loader"></div>
+      <h2>Searching GitHub...</h2> -->
+    <!-- From Uiverse.io by alexruix -->
+    <div class="loader"></div>
+  </div>
+
+  <div id="sidebar-overlay" class="hidden-element" aria-hidden="true"></div>
+
+  <header id="mobile-header">
+    <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+      aria-controls="sidebar">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <h2>GitHub <span>Finder</span></h2>
+  </header>
+
+  <header id="sidebar">
+    <div id="sidebar-top">
+      <h1>GitHub <span>Finder</span></h1>
+      <p>Find GitHub profiles easily</p>
+    </div>
+
+    <nav>
+      <ul>
+        <span id="overview-btn"><i class="fa-solid fa-house"></i>
+          <li>Overview</li>
+        </span>
+        <span id="repositories-btn"><i class="fa-solid fa-book"></i>
+          <li>Repositories</li>
+        </span>
+        <span id="favorite-btn"><i class="fa-solid fa-star"></i>
+          <li>Favorites</li>
+        </span>
+        <span id="settings-btn"><i class="fa-solid fa-gear"></i>
+          <li>Settings</li>
+        </span>
+        <span id="about-btn"><i class="fa-solid fa-circle-info"></i>
+          <li>About</li>
+        </span>
+      </ul>
+    </nav>
+
+    <div id="sidebar-bottom">
+      <h3>Dark Mode</h3>
+      <label class="switch">
+        <input type="checkbox" />
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div id="sidebar-footer">
+      <p>@2026 GitHub Finder</p>
+      <p>Made with ❤️ by Akshat Verma</p>
+    </div>
+  </header>
+
+  <main>
+    <nav id="search-top">
+      <div>
+        <div>
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-user" placeholder="akshatvofficial" />
+        </div>
+        <button id="search-btn">Search</button>
+      </div>
+    </nav>
+    <section id="bottom" class="">
+      <!-- this is the overview part -->
+      <section id="left">
+        <div id="left-top">
+          <section id="profile-card">
+            <div>
+              <img id="user-img" src="https://avatars.githubusercontent.com/u/202913796?v=4" alt="Profile">
+            </div>
+            <div id="profile-card-right">
+              <span>
+                <h2>Akshat</h2>
+              </span>
+              <span id="user-loc">
+                <h3>@AkshatVOfficial</h3>
+                <span style="display: flex">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <h3>india</h3>
+                </span>
+              </span>
+              <p id="bio">💻 BSc PCM Student → Future BCA CS | Learning Full Stack (Frontend) | Building projects &amp;
+                solving problems</p>
+              <div id="profile-card-bottom">
+                <span><i class="fa-regular fa-building"></i>
+                  <h5>GitHub</h5>
+                </span>
+                <span><i class="fa-solid fa-link"></i><a id="github-link"
+                    href="https://github.com/AkshatVOfficial">https://github.com/AkshatVOfficial</a></span>
+                <span><i class="fa-regular fa-calendar"></i>
+                  <h5 id="date-joined">Joined Mar 12, 2025</h5>
+                </span>
+              </div>
+              <div id="buttons">
+                <a href="https://github.com/AkshatVOfficial"><button id="visit-github">
+                    Visit GitHub
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i></button></a>
+              </div>
+            </div>
+          </section>
+
+          <section id="portfolio">
+            <div>
+              <div>
+                <i class="fa-brands fa-bitbucket"></i>
+                <span>
+                  <h2>13</h2>
+                  <p>Repositories</p>
+                </span>
+              </div>
+              <div>
+                <i class="fa-solid fa-users"></i>
+                <span>
+                  <h2>0</h2>
+                  <p>Followers</p>
+                </span>
+              </div>
+              <div>
+                <i class="fa-solid fa-user-group"></i>
+                <span>
+                  <h2>2</h2>
+                  <p>Following</p>
+                </span>
+              </div>
+            </div>
+
+          </section>
+          <div class="repo-top">
+            <h1>Top Repositories</h1>
+          </div>
+        </div>
+
+        <!-- this is repo part -->
+        <section id="all-repositories">
+          <section class="repositories">
+            <h3>AkshatVOfficial</h3>
+            <p># Hi, I'm Akshat 👋 💻 BSc PCM Student 🚀 Aspiring Full Stack Developer</p>
+            <div>
+              <span><i class="fa-solid fa-circle"></i>
+                <h5>other</h5>
+              </span>
+              <span><i class="fa-regular fa-star"></i>
+                <h5>0</h5>
+              </span>
+            </div>
+          </section>
+          <section class="repositories">
+            <h3>ageCalculator</h3>
+            <p>A simple utility that calculates a user's exact age in years and months based on their date of birth.</p>
+            <div>
+              <span><i class="fa-solid fa-circle"></i>
+                <h5>HTML</h5>
+              </span>
+              <span><i class="fa-regular fa-star"></i>
+                <h5>0</h5>
+              </span>
+            </div>
+          </section>
+          <section class="repositories">
+            <h3>expenseTracker</h3>
+            <p>A personal finance management application that helps users track income and expenses, categorize
+              transactions, view statistics with charts, and securely store data using Local Storage.</p>
+            <div>
+              <span><i class="fa-solid fa-circle"></i>
+                <h5>JavaScript</h5>
+              </span>
+              <span><i class="fa-regular fa-star"></i>
+                <h5>1</h5>
+              </span>
+            </div>
+          </section>
+          <section class="repositories">
+            <h3>ezCalculator</h3>
+            <p>A responsive calculator that performs basic arithmetic operations with a clean and user-friendly
+              interface.</p>
+            <div>
+              <span><i class="fa-solid fa-circle"></i>
+                <h5>CSS</h5>
+              </span>
+              <span><i class="fa-regular fa-star"></i>
+                <h5>0</h5>
+              </span>
+            </div>
+          </section>
+          <section class="repositories">
+            <h3>ezCurrency</h3>
+            <p>A currency conversion tool that provides live exchange rates and instantly converts between multiple
+              international currencies.</p>
+            <div>
+              <span><i class="fa-solid fa-circle"></i>
+                <h5>CSS</h5>
+              </span>
+              <span><i class="fa-regular fa-star"></i>
+                <h5>0</h5>
+              </span>
+            </div>
+          </section>
+        </section>
+      </section>
+
+      <section id="right">
+        <section id="recent-search-section">
+          <div class="right-top">
+            <h3>
+              <i class="fa-solid fa-clock-rotate-left" style="color: var(--finder)"></i>
+              Recent Searches
+            </h3>
+          </div>
+          <section id="recent-search">
+
+          </section>
+        </section>
+        <section id="favorites-section">
+          <div class="right-top">
+            <h3>
+              <i class="fa-solid fa-star" style="color: rgb(255, 200, 0)"></i>
+              Favorites
+            </h3>
+            <button id="view-all-favorites">View all</button>
+          </div>
+          <section id="favorites">
+
+            </div>
+          </section>
+        </section>
+      </section>
+    </section>
+    <!-- this is the repo page  -->
+    <section id="repo-page-top" class="hidden-element">
+      <h1>
+        <i class="fa-solid fa-code-compare" style="color: rgb(0, 0, 0)"></i>
+        All Repositories
+      </h1>
+      <section id="repo-page">
+
+      </section>
+      <div id="repo-btn">
+        <button id="previous-repo">Previous</button>
+        <button id="next-repo">Next</button>
+      </div>
+    </section>
+    <!-- this is the fav page  -->
+    <section id="fav-page" class="hidden-element">
+      <h1><i class="fa-solid fa-star"></i> Favorites</h1>
+      <p>Your favorite GitHub profiles</p>
+      <section id="favorite-list"></section>
+    </section>
+    <!-- this is settings page  -->
+    <section id="settings-page" class="hidden-element">
+      <h1><i class="fa-solid fa-gear"></i> Settings</h1>
+      <p>Customise your GitHub Finder experience.</p>
+
+      <section id="settings-down">
+        <section>
+          <h2>Appearance</h2>
+          <div>
+            <h3>Theme</h3>
+            <p>Choose your preferred theme</p>
+          </div>
+          <div>
+            <button><i class="fa-regular fa-lightbulb"></i>Light</button>
+            <button><i class="fa-solid fa-lightbulb"></i>Dark</button>
+          </div>
+          <div>
+            <h3>Accent Color</h3>
+            <p>Choose your favorite accent color</p>
+          </div>
+          <div id="accent">
+            <i class="fa-solid fa-circle" id="accent-purple" style="color: purple"></i>
+            <i class="fa-solid fa-circle" id="accent-blue" style="color: navy"></i>
+            <i class="fa-solid fa-circle" id="accent-green" style="color: green"></i>
+            <i class="fa-solid fa-circle" id="accent-yellow" style="color: goldenrod"></i>
+            <i class="fa-solid fa-circle" id="accent-orange" style="color: orangered"></i>
+            <i class="fa-solid fa-circle" id="accent-red" style="color: red"></i>
+            <i class="fa-solid fa-circle" id="accent-pink" style="color: rgb(194, 0, 113)"></i>
+          </div>
+          <h3>Data & Storage</h3>
+          <div class="final">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <div>
+              <h3>Clear Search History</h3>
+              <p>Remove all recent searches</p>
+            </div>
+            <button id="clear-search-history">Clear</button>
+          </div>
+
+          <div class="final">
+            <i class="fa-solid fa-book-bookmark"></i>
+            <div>
+              <h3>Clear Favorites</h3>
+              <p>Remove all favorite profiles</p>
+            </div>
+            <button id="clear-favorites">Clear</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Preferences</h2>
+
+          <div class="final">
+            <i class="fa-solid fa-book-bookmark"></i>
+            <div>
+              <h3>Save Search History</h3>
+              <p>Save recent searches to local storage</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="checkbox-history" />
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="final">
+            <i class="fa-solid fa-book-bookmark"></i>
+            <div>
+              <h3>Remove Favorite Section</h3>
+              <p>Remove favorite profiles from home</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="checkbox-favorites" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </section>
+      </section>
+    </section>
+    <!-- this is the about page  -->
+    <section id="about" class="hidden-element">
+      <span><img src="https://cdn.pixabay.com/photo/2022/01/30/13/33/github-6980894_1280.png" alt="" />
+      </span>
+      <h1>GitHub Finder</h1>
+      <p>Find GitHub profiles easily</p>
+      <br />
+      <p>
+        A modern web application to search, explore and compare GitHub
+        profiles.
+        <br />
+        Build with love using vanilla JavaScript, HTML, CSS and GitHub API by
+        Akshat Verma.
+      </p>
+      <br />
+      <div>
+        <button>
+          <i class="fa-brands fa-html5" style="color: rgb(255, 61, 0)"></i>
+          HTML
+        </button>
+        <button>
+          <i class="fa-brands fa-css3-alt" style="color: rgb(0, 124, 255)"></i>
+          CSS
+        </button>
+        <button>
+          <i class="fa-brands fa-js" style="color: rgb(255, 199, 0)"></i>
+          JavaScript
+        </button>
+        <button>
+          <i class="fa-brands fa-github" style="color: rgb(0, 0, 0)"></i>
+          GitHub API
+        </button>
+      </div>
+
+      <div id="all-links"></div>
+    </section>
+  </main>
+  <script src="settings.js"></script>
+  <script src="overview.js"></script>
+  <script src="repo.js"></script>
+  <script src="toggle.js"></script>
+</body>
+
+</html>
